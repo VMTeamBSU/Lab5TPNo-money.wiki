@@ -1,0 +1,1 @@
+![FIle diagram](https://github.com/VMTeamBSU/Lab5TPNo-money/blob/master/Diagrams/UMLDiagramm.png)
