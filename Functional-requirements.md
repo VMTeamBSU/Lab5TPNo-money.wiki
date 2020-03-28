@@ -1,6 +1,3 @@
-
-# Functional requirements
-
 Give the following information:
 - for each helicopter - the total number of hours that they flew after
 capital repairs, and flight time resource
