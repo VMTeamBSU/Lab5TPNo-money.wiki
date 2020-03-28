@@ -1,7 +1,7 @@
 
 # Functional requirements
 
-give the following information:
+Give the following information:
 - for each helicopter - the total number of hours that they flew after
 capital repairs, and flight time resource
 - for each helicopter - a list of completed flights indicating the total weight
@@ -28,4 +28,14 @@ flights performed by him
  - 2.1 User logins using his name or password
  - 2.2 Main menu appears
 
-3. User want
+3. User Gets requested info
+ - 3.1 User chooses option in main menu
+ - 3.2 If User has admin permissions 
+   - 3.2.1 User can specify the request
+ - 3.3 User gets requested info , displayed in console
+
+4. Admin wants to register new user/helicopter/flight
+ - 4.1 Admin chooses option "registration"
+ - 4.2 Admin chooses the registration type (user,helicopter,flight)
+ - 4.3 Admin inserts requested data 
+ - 4.4 The registration result is displayed in console
