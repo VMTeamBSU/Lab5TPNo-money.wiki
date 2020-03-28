@@ -15,3 +15,5 @@ his crew and the amount of money earned
 - for the crew that has earned the maximum amount of money - all information about
 flights performed by him
 - by crew (or crew member), - all information about flights performed by him.
+
+![Use-case diagram](https://github.com/VMTeamBSU/Lab5TPNo-money/blob/master/Diagrams/Use%20case%20Use%20Case%20diagram.png)
